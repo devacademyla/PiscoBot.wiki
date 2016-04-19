@@ -89,5 +89,5 @@ These are the default BotKit types. Read more on them [here](https://github.com/
 |`direct_message`|Bot is sent a PM|
 |`direct_mention`|Bot is mentioned directly: `@bot make me a sandwich`|
 |`mention`|Bot is mentioned in a message: `hey @bot make me a sandwich`|
-|`ambient`|Message that doesn't mention bot in any way `make me a sandwich`|
+|`ambient`|Message that doesn't mention bot in any way: `make me a sandwich`|
 
