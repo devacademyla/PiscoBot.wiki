@@ -19,17 +19,16 @@ A script for PiscoBot uses the following template:
 ```js
 'use strict';
 
-function yourFunction(bot, controller, message) {
-  // Your code here, EG:
-  // bot.reply(message, 'Your reply here!");
+function makeSandwich(bot, controller, message) {
+  // Make sandwich here
 }
 module.exports = {
-  name: 'name',
-  author: 'John Doe (username)',
-  patterns: ['matching patterns'],
+  name: 'sandwich',
+  author: 'Your Name (yourgithubusername)',
+  patterns: ['make me a sandwich'],
   types: ['direct_message', 'direct_mention', 'mention', 'ambient'],
-  description: 'Describe your script here!',
-  command: yourFunction,
+  description: 'Bot makes you a sandwich',
+  command: makeSandwich,
 };
 ```
 
@@ -63,7 +62,7 @@ Each script should have valid metadata or our Travis builds won't work correctly
 
 ##### Name
 ```js
-name: 'ping',
+name: 'sandwich',
 ```
 This is the name of your script. 
 
@@ -72,4 +71,23 @@ This is the name of your script.
 author: 'Your Name (yourgithubusername)',
 ```
 This is you! Make sure to credit yourself. :grin: 
+
+##### Patterns
+```js
+patterns: ['make me a sandwich'],
+```
+This is an array of RegExp patterns that will let the bot find your command. If you use escaped characters, make sure to double escape them (eg: `\\s`) until we fix this issue.
+
+##### Types
+```js
+types: ['direct_message', 'direct_mention', 'mention', 'ambient'],
+```
+These are the default BotKit types. Read more on them [here](https://github.com/howdyai/botkit/blob/master/readme.md#matching-patterns-and-keywords-with-hears).
+
+|Type|Description|
+|---|---|
+|`direct_message`|Bot is sent a PM|
+|`direct_mention`|Bot is mentioned directly: `@bot make me a sandwich`|
+|`mention`|Bot is mentioned in a message: `hey @bot make me a sandwich`|
+|`ambient`|Message that doesn't mention bot in any way `make me a sandwich`|
 
