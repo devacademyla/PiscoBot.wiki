@@ -81,9 +81,9 @@ Moises - 1
 As a bot administrator, I wish to change the settings the bot has for a channel to be able to enable or disable specific features from a channel.
 
 ### Acceptance criteria
-When I message the bot to configure settings for a channel, I should recieve a PM with further instructions.
-When I message the bot privately to configure channel settings, I should be able to use #channel-names to view and manage settings for them.
-When I try to execute commands that have been in a channel, I should receive a message saying that that specific module has been disabled in that channel.
+* When I message the bot to configure settings for a channel, I should recieve a PM with further instructions.
+* When I message the bot privately to configure channel settings, I should be able to use #channel-names to view and manage settings for them.
+* When I try to execute commands that have been in a channel, I should receive a message saying that that specific module has been disabled in that channel.
 
 ### Design
 ```
